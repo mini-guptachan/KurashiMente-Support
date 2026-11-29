@@ -25,6 +25,8 @@
   <link rel="icon" href="/favicon.png" type="image/png">
   <link rel="apple-touch-icon" href="/apple-touch-icon.png">
   <link rel="stylesheet" href="/style.css?v=7117a521b2">
+  <link rel="stylesheet" href="/ohm-measure.css?v=758761f1f2">
+  <script src="/ohm-analytics.js?v=66fcba6f4e" defer data-ga-id="G-4R1SRFNZGB" data-page="https://kurashimainte.ohm.software/" data-group="Kurashi Mente" data-role="product_site" data-choice-days="180"></script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "MobileApplication", "name": "くらしメンテ", "description": "フィルター掃除、消耗品の交換、設備の点検。済ませた日を記録すると、決めた間隔から次の予定日を自動で更新します。無料・広告なし・会員登録なし、データはiPhoneの中だけ。", "url": "https://kurashimainte.ohm.software/", "installUrl": "https://apps.apple.com/jp/app/id6802042667", "downloadUrl": "https://apps.apple.com/jp/app/id6802042667", "sameAs": ["https://apps.apple.com/jp/app/id6802042667"], "operatingSystem": "iOS 17.0以降", "applicationCategory": "LifestyleApplication", "inLanguage": "ja", "image": "https://kurashimainte.ohm.software/img/icon-512.png", "screenshot": ["https://kurashimainte.ohm.software/img/screen-today.webp", "https://kurashimainte.ohm.software/img/screen-items.webp", "https://kurashimainte.ohm.software/img/screen-add.webp", "https://kurashimainte.ohm.software/img/screen-history.webp"], "offers": {"@type": "Offer", "price": "0", "priceCurrency": "JPY"}, "publisher": {"@type": "Organization", "@id": "https://ohm.software/#org", "name": "Ohm Software", "url": "https://ohm.software/"}}</script>
   <script type="application/ld+json">{"@context": "https://schema.org", "@type": "FAQPage", "mainEntity": [{"@type": "Question", "name": "料金はかかりますか？", "acceptedAnswer": {"@type": "Answer", "text": "App Storeから無料でダウンロードして使えます。広告はありません。会員登録もいりません。"}}, {"@type": "Question", "name": "記録すると、次の予定日はどう決まりますか？", "acceptedAnswer": {"@type": "Answer", "text": "「実施済みとして記録」を押すと、その日が履歴に残り、項目ごとに決めた間隔（日・週・月・年）を足した日が次の予定日になります。たとえば1週間ごとの項目を8月14日に記録すると、次の予定日は8月21日です。毎週の曜日を指定することもできます。"}}, {"@type": "Question", "name": "予定日を過ぎてしまったら、どうなりますか？", "acceptedAnswer": {"@type": "Answer", "text": "「期限超過」として今日の画面に残ります。できるときに実施して記録すると、記録した日から次の予定日を数え直します。"}}, {"@type": "Question", "name": "通知は届きますか？", "acceptedAnswer": {"@type": "Answer", "text": "通知を有効にした項目だけ、iPhoneのローカル通知でお知らせします。通知を許可しなくてもアプリは使えます。通知の内容が外部へ送信されることはありません。"}}, {"@type": "Question", "name": "掃除や交換の間隔は、どう決めればよいですか？", "acceptedAnswer": {"@type": "Answer", "text": "テンプレートから選んで、頻度や場所を自由に変えられます。アプリやこのページに出てくる頻度は目安です。設備や製品の取扱説明書、メーカーの推奨、住まいの環境に合わせて調整してください。"}}, {"@type": "Question", "name": "データはどこに保存されますか？ほかの端末と同期できますか？", "acceptedAnswer": {"@type": "Answer", "text": "メンテナンス名、場所、予定日、実施履歴、通知設定は、お使いのiPhoneの中だけに保存されます。開発者のサーバーへの送信や、iCloud（CloudKit）による同期は行いません。"}}, {"@type": "Question", "name": "データを削除したいときは？", "acceptedAnswer": {"@type": "Answer", "text": "設定の「すべてのデータを削除」から、アプリ内のメンテナンス項目と履歴を削除できます。アプリを削除した場合も、端末内のアプリデータは削除されます。"}}, {"@type": "Question", "name": "対応している機種と言語は？", "acceptedAnswer": {"@type": "Answer", "text": "iOS 17以降のiPhoneで使えます。表示は日本語です。"}}]}</script>
   <script src="/demo.js?v=c32ec2eb91" defer></script>
@@ -162,7 +164,7 @@
         </div>
         <ul class="plain-list">
           <li>通知を有効にした項目だけ、iPhoneのローカル通知でお知らせします。</li>
-          <li>データはこの端末内にのみ保存されます。会員登録、広告、アクセス解析、外部送信はありません。</li>
+          <li>データはこの端末内にのみ保存されます。アプリに、会員登録、広告、アクセス解析、外部送信はありません。</li>
         </ul>
       </div>
     </section>
@@ -192,7 +194,7 @@
       <div class="narrow">
         <div class="card tint">
           <h2 id="privacy-title">記録は、iPhoneの中だけ</h2>
-          <p>くらしメンテは、入力したメンテナンス項目や履歴を開発者のサーバーへ送信・収集しません。広告、アクセス解析、ユーザー追跡、会員登録はありません。</p>
+          <p>くらしメンテは、入力したメンテナンス項目や履歴を開発者のサーバーへ送信・収集しません。アプリに、広告、アクセス解析、ユーザー追跡、会員登録はありません。</p>
           <p><a href="/privacy">プライバシーポリシー</a>をご確認ください。</p>
         </div>
       </div>
@@ -224,7 +226,7 @@
           <h2>プライバシー</h2>
           <p><a href="/privacy">プライバシーポリシー</a>をご確認ください。</p>
         </div>
-        <p class="note"><small>最終更新：2026年11月24日</small></p>
+        <p class="note"><small>最終更新：2026年11月29日</small></p>
       </div>
     </section>
 
@@ -241,6 +243,24 @@
     <div class="wrap">
       <p class="foot-links"><a href="/">くらしメンテ</a><a href="/#support">サポート</a><a href="/privacy">プライバシーポリシー</a><a href="https://apps.apple.com/jp/app/id6802042667">App Store</a><a href="mailto:contact@ohm.software">contact@ohm.software</a></p>
       <p class="ohm-publisher"><a href="https://ohm.software/ja/" aria-label="Ohm Softwareのサイト"><picture><source srcset="/ohm-software-on-dark.svg" media="(prefers-color-scheme: dark)"><img src="/ohm-software-on-light.svg" width="179" height="24" alt="" loading="lazy" decoding="async"></picture></a></p>
+      <details class="ohm-measure" lang="ja">
+        <summary>このサイトのアクセス解析（任意）</summary>
+        <div class="ohm-measure-body">
+          <p>この設定は、このウェブサイト（kurashimainte.ohm.software）のトップページだけのものです。アプリ「くらしメンテ」の動作や、アプリのプライバシーポリシーには関係ありません。</p>
+          <p>初期設定はオフです。「許可する」を押すまで、Cookie は保存されず、Google へは何も送信されません。</p>
+          <p>許可すると、このページを開いたときに、お使いのブラウザから Google LLC の「Google アナリティクス」へ次の情報が送信されます。</p>
+          <ul>
+            <li>このページの URL（「?」以降を除きます）とタイトル</li>
+            <li>直前に見ていたサイトのドメイン名（URL 全体は送りません）</li>
+            <li>ブラウザと端末の種類、画面サイズ、言語設定、IP アドレスから Google が推定するおおよその地域</li>
+            <li>このサイトのファーストパーティ Cookie（名前が「ohm_ga」で始まるもの）に保存する識別子（保存期間は最長180日）</li>
+          </ul>
+          <p>利用目的は、このページが見られた回数を、発行元の Ohm Software がアプリごとに把握することだけです。広告向けの機能と Google シグナルは無効にしています。このサイトのほかのページでは計測しません。送信された情報は、Google のポリシーに従って扱われます。<a href="https://policies.google.com/technologies/partner-sites?hl=ja" rel="noopener">Google のサービスを使用するサイトやアプリから収集した情報の Google による使用</a></p>
+          <p>選択は、このブラウザに180日間記憶し、ここでいつでも変更できます。オフにすると、上記の Cookie を削除します。ブラウザが Global Privacy Control または Do Not Track の信号を送っている間は、オフのままです。</p>
+          <p class="ohm-measure-status" role="status" data-ohm-consent="status" data-on="アクセス解析はオンです。" data-off="アクセス解析はオフです。" data-signal="ブラウザが Global Privacy Control または Do Not Track の信号を送っているため、アクセス解析はオフです。">アクセス解析はオフです。</p>
+          <p class="ohm-measure-actions" data-ohm-consent="controls" hidden><button type="button" data-ohm-consent="allow" aria-pressed="false">許可する</button><button type="button" data-ohm-consent="deny" aria-pressed="false">オフにする</button></p>
+        </div>
+      </details>
     </div>
   </footer>
 </body>
