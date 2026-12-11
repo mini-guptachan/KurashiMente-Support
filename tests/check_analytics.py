@@ -61,7 +61,9 @@ for needle in ("ad_storage: 'denied', ad_user_data: 'denied', ad_personalization
                "navigator.doNotTrack === '1'", 'PAGE = page.origin + page.pathname', "REFERRER = from.origin + '/'"):
     check(needle in client, f'client no longer contains: {needle}')
 
-pages = {name: (ROOT / name).read_text() for name in ('index.html', 'privacy.html', '404.html')}
+# Every page of the site: the three top-level pages and the guides under guide/.
+pages = {str(path.relative_to(ROOT)): path.read_text() for path in sorted(ROOT.rglob('*.html')) if '.wrangler' not in path.parts}
+check({'index.html', 'privacy.html', '404.html'} <= set(pages), 'a top-level page is missing')
 for name, raw in pages.items():
     page = Page(raw)
     # As shipped, a page asks no other host for a script, image, style or frame, and has no inline Google tag.
@@ -116,10 +118,17 @@ check('partner-sites?hl=ja' in privacy, 'privacy.html: Google policy link')
 check(Page(privacy).find('link', rel='canonical')[0]['href'] == ORIGIN + '/privacy', 'privacy.html: canonical changed')
 
 sitemap = (ROOT / 'sitemap.xml').read_text()
-check(re.findall(r'<loc>([^<]+)</loc><lastmod>\d{4}-\d\d-\d\d</lastmod>', sitemap) == [ORIGIN + '/', ORIGIN + '/privacy'], 'sitemap.xml: URLs changed')
+listed = re.findall(r'<loc>([^<]+)</loc><lastmod>\d{4}-\d\d-\d\d</lastmod>', sitemap)
+# The sitemap lists the home page, the privacy policy and every guide page, and nothing else.
+guides = sorted(ORIGIN + '/' + name[:-len('index.html')] for name in pages if name.startswith('guide/'))
+check(listed[0] == ORIGIN + '/' and listed[-1] == ORIGIN + '/privacy' and sorted(listed[1:-1]) == guides and len(listed) == sitemap.count('<url>'),
+      'sitemap.xml: URLs do not match the pages')
+for name, raw in pages.items():
+    if name.startswith('guide/'):
+        check(f'<link rel="canonical" href="{ORIGIN}/{name[:-len("index.html")]}">' in raw, f'{name}: canonical')
 check((ROOT / 'robots.txt').read_text() == f'User-agent: *\nAllow: /\n\nSitemap: {ORIGIN}/sitemap.xml\n', 'robots.txt changed')
 
 if failures:
     print('\n'.join(failures))
     sys.exit(f'{len(failures)} check(s) failed')
-print('analytics checks passed: index.html, privacy.html, 404.html')
+print(f'analytics checks passed: {len(pages)} pages')

@@ -39,7 +39,8 @@ img { max-width: 100%; height: auto; }
 .top nav a:hover, .top nav a[aria-current="page"] { color: var(--text); }
 .pill { flex: none; display: inline-flex; align-items: center; min-height: 44px; padding: 0 16px; border-radius: 999px; background: var(--accent); color: var(--on-accent); text-decoration: none; font-size: .92rem; }
 .pill:hover { background: var(--accent-strong); }
-@media (max-width: 780px) { .top nav { display: none; } .pill { margin-left: auto; } }
+@media (max-width: 1040px) { .top nav { gap: 4px 13px; font-size: .86rem; } .top-in { gap: 12px; } }
+@media (max-width: 940px) { .top nav { display: none; } .pill { margin-left: auto; } }
 
 section { padding: 52px 0; }
 .sec-head { max-width: 40em; margin: 0 auto 30px; text-align: center; }
@@ -166,4 +167,46 @@ p.ohm-publisher { margin: 6px 0 0; padding: 0; line-height: 0; }
   html { scroll-behavior: auto; }
   .task { transition: none; }
   .task.is-done .task-icon, .history li { animation: none; }
+}
+
+/* ガイド（/guide/ 以下の読みもの） */
+.crumbs { display: flex; flex-wrap: wrap; align-items: center; gap: 0 8px; margin-bottom: 4px; font-size: .9rem; color: var(--muted); }
+.crumbs a { display: inline-flex; align-items: center; min-height: 44px; color: var(--muted); font-weight: 500; }
+.guide .answer { margin-top: 14px; font-size: 1.05rem; }
+.guide .updated { margin-top: 8px; font-size: .86rem; color: var(--muted); }
+.guide section h3 { font-size: 1.05rem; margin: 20px 0 4px; }
+.guide section p + p, .guide section ul + p, .guide section ol + p, .guide section .table-wrap + p { margin-top: 12px; }
+.guide section ul, .guide section ol { margin: 8px 0 0; padding-left: 1.3em; }
+.guide section li + li { margin-top: 6px; }
+.guide section.tint { background: var(--accent-soft); box-shadow: none; }
+.guide .table-wrap { margin-top: 12px; border-radius: 14px; box-shadow: none; }
+.guide table { min-width: 520px; }
+.guide tbody th { white-space: normal; min-width: 7.5em; }
+.guide td b { color: var(--accent); }
+.guide section .checklist { list-style: none; padding-left: 0; margin-top: 2px; }
+.guide section .checklist li + li { margin-top: 0; border-top: 1px solid var(--border); }
+.checklist label { display: flex; align-items: flex-start; gap: 12px; min-height: 44px; padding: 9px 0; cursor: pointer; }
+.checklist input { flex: none; width: 22px; height: 22px; margin: 3px 0 0; accent-color: var(--accent); }
+.checklist input:checked + span { color: var(--muted); text-decoration: line-through; }
+.sources li { font-size: .93rem; }
+.guide-list { list-style: none; display: grid; gap: 12px; margin: 22px 0 0; padding: 0; }
+.guide-list a { display: block; padding: 16px 20px; background: var(--surface); border: 1px solid var(--border); border-radius: 18px; box-shadow: var(--shadow); color: var(--text); text-decoration: none; }
+.guide-list a:hover { border-color: var(--accent); }
+.guide-list b { display: block; color: var(--accent); font-size: 1.05rem; line-height: 1.5; }
+.guide-list span { display: block; margin-top: 2px; color: var(--muted); font-size: .93rem; font-weight: 400; }
+.more-link { margin-top: 16px; text-align: center; }
+@media print {
+  .top, footer, .skip, .guide section.tint { display: none; }
+  .doc section { box-shadow: none; border: 1px solid #ccc; break-inside: avoid; }
+}
+/* 狭い画面では、ガイドの表を1行ずつ積んで見せる（横にずらさなくても読めるように） */
+@media (max-width: 640px) {
+  .guide .table-wrap { overflow-x: visible; }
+  .guide table, .guide tbody, .guide tr, .guide tbody th, .guide td { display: block; min-width: 0; }
+  .guide thead { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+  .guide tr { padding: 12px 16px; border-bottom: 1px solid var(--border); }
+  .guide tbody tr:last-child { border-bottom: 0; }
+  .guide tbody th, .guide td { padding: 0; border: 0; }
+  .guide td { margin-top: 4px; }
+  .guide td::before { content: attr(data-label) "："; color: var(--muted); font-size: .8rem; font-weight: 600; }
 }

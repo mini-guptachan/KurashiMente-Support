@@ -1,8 +1,21 @@
 # くらしメンテ
 
-フィルター掃除・消耗品の交換・設備の点検を行った日と、次の予定日を記録するiPhoneアプリです。
+> フィルター掃除・消耗品の交換・設備の点検を行った日と、次の予定日を記録するiPhoneアプリ「くらしメンテ」の公式サイトです。アプリの紹介のほか、掃除・交換・点検の頻度の目安を、メーカーや公的機関の出典つきでまとめたガイドがあります。
 
-- [使い方と画面の見本](https://kurashimainte.ohm.software/#try)
-- [掃除・交換・点検の頻度の目安](https://kurashimainte.ohm.software/#frequency)
+## アプリ
+
+- [使い方と画面の見本](https://kurashimainte.ohm.software/#try): 記録すると次の予定日が決まる流れを、ページの中で試せます
+- [よくある質問](https://kurashimainte.ohm.software/#faq): 料金（無料）、次の予定日の決まり方、通知、データの保存場所
 - [サポート](https://kurashimainte.ohm.software/#support)
 - [プライバシーポリシー](https://kurashimainte.ohm.software/privacy)
+
+## ガイド
+
+- [掃除・交換・点検の頻度の目安一覧](https://kurashimainte.ohm.software/guide/souji-koukan-hindo/): エアコン、レンジフード、洗濯槽、歯ブラシ、浄水器、火災警報器、ガス警報器、消火器、給湯器など13項目の目安と出典
+- [エアコンのフィルター掃除の頻度と手順](https://kurashimainte.ohm.software/guide/aircon-filter-souji/): 2週間に1回の目安、5つの手順、夏前の試運転
+- [住宅用火災警報器の点検方法と交換時期](https://kurashimainte.ohm.software/guide/kasai-keihouki-tenken/): 作動確認の手順、点検する時期、設置から10年の交換
+- [洗濯槽の掃除頻度と洗剤の注意](https://kurashimainte.ohm.software/guide/sentakusou-souji-hindo/): 月1回〜2か月に1回の目安、使える洗剤と使えない洗剤
+- [家の点検・メンテナンス月別カレンダー](https://kurashimainte.ohm.software/guide/ie-no-tenken-calendar/): 12か月の予定表と、くり返す間隔の一覧
+- [年末大掃除の順番とチェックリスト](https://kurashimainte.ohm.software/guide/oosouji-junban-checklist/): 上から下へ・奥から手前へ、場所べつのチェックリスト
+- [賃貸の退去前チェックリスト](https://kurashimainte.ohm.software/guide/taikyo-mae-checklist/): 掃除する場所と、国土交通省のガイドラインによる原状回復の考え方
+- [ガイドの一覧](https://kurashimainte.ohm.software/guide/)

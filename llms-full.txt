@@ -1,5 +1,17 @@
 # くらしメンテ
 
-[公式サイト](https://kurashimainte.ohm.software/)は、自宅の掃除、交換、点検の予定を管理するiPhoneアプリを紹介しています。メンテナンスを済ませた日を記録すると、項目ごとに設定した間隔から次の予定日が決まります。[操作の見本](https://kurashimainte.ohm.software/#try)でこの流れを確認できます。
+[公式サイト](https://kurashimainte.ohm.software/)は、自宅の掃除、交換、点検の予定を管理するiPhoneアプリを紹介しています。メンテナンスを済ませた日を記録すると、項目ごとに設定した間隔から次の予定日が決まります。[操作の見本](https://kurashimainte.ohm.software/#try)でこの流れを確認できます。アプリは無料で、広告や会員登録はなく、記録はiPhoneの中だけに保存されます。
 
 [頻度の目安](https://kurashimainte.ohm.software/#frequency)には身近な作業例があります。[よくある質問](https://kurashimainte.ohm.software/#faq)と[サポート](https://kurashimainte.ohm.software/#support)では、使い方や問い合わせ先を案内しています。記録の保存場所や情報の取り扱いは[プライバシーポリシー](https://kurashimainte.ohm.software/privacy)に記載しています。
+
+## ガイド（2026年12月11日公開）
+
+頻度や時期は、メーカーや公的機関が公開している目安で、各ページに出典のリンクがあります。機種や使い方で変わるため、取扱説明書が優先です。
+
+- [掃除・交換・点検の頻度の目安一覧](https://kurashimainte.ohm.software/guide/souji-koukan-hindo/)：エアコンのフィルター掃除は2週間に1回程度（お掃除機能のない機種）。レンジフードのフィルターと油受けは1か月に1回以上、羽根は1年に1回以上（深形の例）。洗濯槽の洗浄は月に1回、または1〜2か月に1回。歯ブラシは1か月に一度。浄水器のカートリッジは蛇口直結型で3か月（1日10L、クリンスイの場合）。住宅用火災警報器の本体は設置後10年、ガス警報器は5年、住宅用消火器はおおむね5年。家庭用給湯器の設計上の標準使用期間は製造から10年。
+- [エアコンのフィルター掃除の頻度と手順](https://kurashimainte.ohm.software/guide/aircon-filter-souji/)：電源を切る、フィルターを外す、表側から掃除機で吸う、汚れがひどければ中性洗剤で軽く水洗い、日陰で乾かして戻す。内部の掃除は専門業者に任せる。試運転は5月中旬を目途に、冷房の最低温度で10分ほど。
+- [住宅用火災警報器の点検方法と交換時期](https://kurashimainte.ohm.software/guide/kasai-keihouki-tenken/)：ボタンを押すか、ひもを引いて音を確かめる。鳴らなければ電池切れか故障。春（3月1日〜7日）と秋（例年11月9日〜15日）の火災予防運動の時期に行うと覚えやすい。本体は設置から10年を目安に交換。
+- [洗濯槽の掃除頻度と洗剤の注意](https://kurashimainte.ohm.software/guide/sentakusou-souji-hindo/)：パナソニックは月に1回、日立は1〜2か月に1回（自動おそうじを使う機種は3〜4か月に1回）。日立のドラム式は酸素系や台所用の漂白剤を使わない。塩素系は単独で、換気をして使う。
+- [家の点検・メンテナンス月別カレンダー](https://kurashimainte.ohm.software/guide/ie-no-tenken-calendar/)：1月は水道管の凍結対策、3月と11月は火災警報器、5月はエアコンの試運転、6月は側溝と排水口、9月は備蓄、10月は暖房器具の点検、12月は大掃除。
+- [年末大掃除の順番とチェックリスト](https://kurashimainte.ohm.software/guide/oosouji-junban-checklist/)：上から下へ、奥から手前へ。不用品の処分、水まわり、キッチン、部屋のほこり、窓、床、玄関の順。
+- [賃貸の退去前チェックリスト](https://kurashimainte.ohm.software/guide/taikyo-mae-checklist/)：国土交通省のガイドラインでは、経年変化と通常損耗は借りた人の負担ではなく、手入れを怠って広がった汚れなどは負担になりうる。場所べつの掃除チェックリストと、立ち会いの準備。
